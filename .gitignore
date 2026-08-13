@@ -1,0 +1,12 @@
+# Windows
+Thumbs.db
+desktop.ini
+
+# Tableau temporary / lock files
+*.twb~ 
+*.tmp
+*.twbr
+
+# IDE / editor files
+.vscode/
+.idea/
